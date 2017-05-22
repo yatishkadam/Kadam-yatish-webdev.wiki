@@ -13,53 +13,53 @@ My project is a Web application where people can write and search for movie revi
 1. Content owners
 
 ### Goals
-### Movie fans:
-1. A common platform to share their views
-1. Find new movies 
-1. connect and socialize with other movie fans
+1. Movie fans:
+-- A common platform to share their views
+-- Find new movies 
+-- connect and socialize with other movie fans
 
-### Editors
-1. Platform to share their views
-1. Connect with content owners and fans
-1. earn revenue
+1. Editors
+-- Platform to share their views
+-- Connect with content owners and fans
+-- earn revenue
 
-### Content owners 
-1. get a platform to advertise Content
-1. help to endorse other Editors
-1. Connect with fans  
-1. earn revenue
+1. Content owners 
+-- get a platform to advertise Content
+-- help to endorse other Editors
+-- Connect with fans  
+-- earn revenue
 
 ### Relationship 
 ### User to User
-### Movie fans
-1. one fan can follow many editors and content owners
-1. upvote/comment other users
-### Editors
-1. Review other users content
-1. endorse content owners
-### content owners 
-1. Endorse Editors
+1. Movie fans
+-- one fan can follow many editors and content owners
+-- upvote/comment other users
+1. Editors
+-- Review other users content
+-- endorse content owners
+1. content owners 
+-- Endorse Editors
 
 ### User to domain objects
-### Movie fans
-1. follow Movies
-1. fans can Write reviews 
-### Editors 
-1. Reviews upcoming movies
-1. follow other editors
-1. follow content owners
-### Content Owners
-1. Show Content
-1. Advertise shows
-1. endorse editors
+1. Movie fans
+-- follow Movies
+-- fans can Write reviews 
+1. Editors 
+-- Reviews upcoming movies
+-- follow other editors
+-- follow content owners
+1. Content Owners
+-- Show Content
+-- Advertise shows
+-- endorse editors
 
 ### domain objects to domain objects
-### Movies
-1. can be reviewed by many Editors
-1. can be endorsed by many Users
-### Users 
-1. users can follow Movies
-1. users can follow other users
-### Reviews
-1. can be upvoted/downvoted by other users
-1. reviews can have comments
+1. Movies
+-- can be reviewed by many Editors
+-- can be endorsed by many Users
+1. Users 
+-- users can follow Movies
+-- users can follow other users
+1. Reviews
+-- can be upvoted/downvoted by other users
+-- reviews can have comments
