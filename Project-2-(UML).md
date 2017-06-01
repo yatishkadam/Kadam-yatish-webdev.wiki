@@ -1,1 +1,1 @@
-https://www.lucidchart.com/publicSegments/view/c0fc3686-ec71-4caf-8bea-7db95436ec8c
+![](https://www.lucidchart.com/publicSegments/view/b864e646-90d6-4b46-949e-f7ca19981c20/image.jpeg)
