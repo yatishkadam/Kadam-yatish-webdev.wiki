@@ -7,6 +7,6 @@ i am an aspiring masters student at northeastern university.
 this repository is used to host the code for web dev CS5610.
 
 ### Links 
-Heroku - https://web-dev-spring.herokuapp.com/
-Project -
-Assigment - https://web-dev-spring.herokuapp.com/assignment/profile.html
+1.Heroku - https://web-dev-spring.herokuapp.com/
+1.Project - https://moviesta.herokuapp.com/#!/
+1.Assigment - https://web-dev-spring.herokuapp.com/assignment/profile.html
