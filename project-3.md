@@ -11,3 +11,8 @@ https://api.themoviedb.org/3/movie/166426/images?api_key=10721ee699677de0513ac45
 
 ### get trailers of the particular movie
 https://api.themoviedb.org/3/movie/166426/videos?api_key=10721ee699677de0513ac45f7b2da68a
+
+
+
+# can be seen in the link
+http://moviesta.herokuapp.com/#!/
